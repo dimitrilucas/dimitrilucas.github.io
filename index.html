@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dimitri Lucas — Legal Operations & Enterprise Transformation</title>
+  <meta name="description" content="Dimitri Lucas — Legal Operations & Digital Transformation leader building durable systems for Legal, Risk, and Compliance at global scale." />
+  <style>
+    :root{
+      --bg:#0b0d10;
+      --card:#10141a;
+      --text:#e9eef5;
+      --muted:#a8b3c4;
+      --hair:#222a36;
+      --accent:#d9e2ff;
+      --max: 980px;
+      --r: 18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 20% 0%, rgba(217,226,255,.12), transparent 50%),
+                  radial-gradient(1000px 700px at 90% 10%, rgba(217,226,255,.08), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+      letter-spacing:.1px;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max); margin:0 auto; padding:40px 20px 64px}
+    header{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:16px; padding:12px 0 28px; border-bottom:1px solid var(--hair);
+    }
+    .brand{display:flex; flex-direction:column; gap:6px}
+    .brand h1{margin:0; font-size:18px; font-weight:650; letter-spacing:.2px}
+    .brand p{margin:0; color:var(--muted); font-size:13px}
+    nav{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+    nav a{
+      font-size:13px; color:var(--muted);
+      padding:8px 10px; border:1px solid transparent; border-radius:999px;
+    }
+    nav a:hover{color:var(--text); border-color:var(--hair); text-decoration:none}
+    .hero{
+      padding:44px 0 24px;
+      display:grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap:18px;
+      align-items:start;
+    }
+    .kicker{color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.12em}
+    .hero h2{margin:10px 0 14px; font-size:40px; line-height:1.05; letter-spacing:-.02em}
+    .hero p{margin:0; color:var(--muted); font-size:16px; max-width:60ch}
+    .pillrow{margin-top:18px; display:flex; gap:10px; flex-wrap:wrap}
+    .pill{
+      font-size:12px; color:var(--muted);
+      padding:8px 10px; border:1px solid var(--hair); border-radius:999px;
+      background: rgba(16,20,26,.35);
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(16,20,26,.92), rgba(16,20,26,.72));
+      border:1px solid var(--hair);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+    }
+    .side{padding:16px}
+    .side h3{margin:0 0 8px; font-size:13px; color:var(--muted); font-weight:650; text-transform:uppercase; letter-spacing:.14em}
+    .side .item{padding:10px 0; border-top:1px solid var(--hair)}
+    .side .item:first-of-type{border-top:0}
+    .side .label{color:var(--muted); font-size:12px; margin-bottom:4px}
+    .side .value{font-size:14px}
+    section{margin-top:26px}
+    .section-title{
+      display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+      margin:0 0 12px;
+    }
+    .section-title h3{margin:0; font-size:14px; color:var(--muted); text-transform:uppercase; letter-spacing:.14em}
+    .section-title span{color:var(--muted); font-size:12px}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:12px;
+    }
+    .box{padding:16px}
+    .box h4{margin:0 0 8px; font-size:15px}
+    .box p{margin:0; color:var(--muted); font-size:14px}
+    .metric{
+      padding:16px;
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      min-height:120px;
+    }
+    .metric .big{font-size:24px; font-weight:700; letter-spacing:-.01em}
+    .metric .small{color:var(--muted); font-size:13px}
+    .ul{margin:10px 0 0; padding-left:18px; color:var(--muted); font-size:14px}
+    .ul li{margin:6px 0}
+    footer{
+      margin-top:44px;
+      padding-top:22px;
+      border-top:1px solid var(--hair);
+      color:var(--muted);
+      font-size:12px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .links{display:flex; gap:12px; flex-wrap:wrap}
+    .links a{color:var(--muted)}
+    .links a:hover{color:var(--text)}
+    @media (max-width: 860px){
+      .hero{grid-template-columns:1fr; padding-top:34px}
+      .hero h2{font-size:34px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Dimitri Lucas</h1>
+        <p>Legal Operations & Digital Transformation • Enterprise systems for Legal, Risk, and Compliance</p>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#impact">Impact</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#focus">Focus</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div>
+        <div class="kicker">Executive Operating Profile</div>
+        <h2>Building durable systems so Legal can operate predictably, defensibly, and at scale.</h2>
+        <p>
+          I lead Legal Operations and digital transformation initiatives that reduce risk exposure, enforce standards, and
+          create spend visibility and operational leverage in global, regulated environments.
+        </p>
+        <div class="pillrow" aria-label="Positioning tags">
+          <div class="pill">Operating model & governance</div>
+          <div class="pill">Outside counsel spend discipline</div>
+          <div class="pill">Legal hold & compliance defensibility</div>
+          <div class="pill">Platform adoption without authority</div>
+          <div class="pill">AI readiness frameworks</div>
+        </div>
+      </div>
+
+      <aside class="card side" aria-label="Quick facts">
+        <h3>Quick facts</h3>
+        <div class="item">
+          <div class="label">Current</div>
+          <div class="value">Legal Operations & Digital Transformation Manager, Sanofi</div>
+        </div>
+        <div class="item">
+          <div class="label">Scope</div>
+          <div class="value">Global Legal / Ethics / Business Integrity operations</div>
+        </div>
+        <div class="item">
+          <div class="label">Operating scale</div>
+          <div class="value">~$250M outside counsel ecosystem (governance + performance)</div>
+        </div>
+        <div class="item">
+          <div class="label">Trajectory</div>
+          <div class="value">Director-level Legal Ops / Enterprise Operations → COO-track</div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="section-title">
+        <h3>About</h3>
+        <span>Positioning statement</span>
+      </div>
+      <div class="card box">
+        <h4>Executive positioning</h4>
+        <p>
+          Legal Operations and transformation leader with deep experience building enterprise-grade systems at the
+          intersection of Legal, Compliance, Risk, and Technology. Track record stabilizing fragmented operations,
+          modernizing legal infrastructure, negotiating and governing external partners, and translating ambiguity into
+          repeatable execution.
+        </p>
+        <ul class="ul">
+          <li>Operates calmly under resistance and scrutiny; resolves cross-functional blockers through credible tradeoffs.</li>
+          <li>Builds enforceable standards: policy + process + system design + adoption path.</li>
+          <li>Moves from “tool deployment” to “operating model change” with measurable outcomes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="impact">
+      <div class="section-title">
+        <h3>Impact</h3>
+        <span>Quantified outcomes</span>
+      </div>
+
+      <div class="grid">
+        <div class="card metric" style="grid-column: span 4;">
+          <div class="big">€2.2M</div>
+          <div class="small">Potential billing issues flagged via AI-enabled invoice review (spend consistency + visibility)</div>
+        </div>
+        <div class="card metric" style="grid-column: span 4;">
+          <div class="big">64%</div>
+          <div class="small">Increase in structured sourcing / intake utilization through redesign + promotion</div>
+        </div>
+        <div class="card metric" style="grid-column: span 4;">
+          <div class="big">10% → 23%</div>
+          <div class="small">Increase in average savings on competitively sourced matters</div>
+        </div>
+
+        <div class="card box" style="grid-column: span 6;">
+          <h4>Risk mitigation</h4>
+          <p>
+            Legal hold workflow transformation and governance improvements designed to reduce exposure to regulatory
+            penalties and sanctions while improving operational throughput.
+          </p>
+          <ul class="ul">
+            <li>Resolved cross-functional security blockers to unlock critical discovery capabilities.</li>
+            <li>Established governance practices via specialized outside counsel partnership.</li>
+          </ul>
+        </div>
+
+        <div class="card box" style="grid-column: span 6;">
+          <h4>Operational leverage</h4>
+          <p>
+            Standardized intake, sourcing, and outside counsel governance to reduce friction, create transparency, and
+            free senior leadership capacity for higher-value work.
+          </p>
+          <ul class="ul">
+            <li>Negotiated and managed law firm panel agreements with limited senior-level support.</li>
+            <li>Implemented digital tracking for key compliance workflows to improve visibility and control.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities">
+      <div class="section-title">
+        <h3>Capabilities</h3>
+        <span>Operating strengths</span>
+      </div>
+
+      <div class="grid">
+        <div class="card box" style="grid-column: span 6;">
+          <h4>Executive operations & governance</h4>
+          <p>Operating models, standards, compliance defensibility, cross-functional alignment, and execution discipline.</p>
+          <ul class="ul">
+            <li>Standards that hold in real-world variance</li>
+            <li>Documentation and decision infrastructure</li>
+            <li>Stakeholder alignment in matrix organizations</li>
+          </ul>
+        </div>
+
+        <div class="card box" style="grid-column: span 6;">
+          <h4>Financial discipline & vendor performance</h4>
+          <p>Outside counsel governance, spend visibility, sourcing rigor, and vendor scorecards.</p>
+          <ul class="ul">
+            <li>Rate structures, panels, and engagement models</li>
+            <li>Cost avoidance and value measurement</li>
+            <li>Partner performance management</li>
+          </ul>
+        </div>
+
+        <div class="card box" style="grid-column: span 6;">
+          <h4>Digital transformation & systems</h4>
+          <p>Platform rollout leadership, workflow automation, adoption design, and AI evaluation frameworks.</p>
+          <ul class="ul">
+            <li>eBilling, legal hold, intake/sourcing workflows</li>
+            <li>Integration problem-solving and rollout stabilization</li>
+            <li>AI readiness: evaluation → governance → program setup</li>
+          </ul>
+        </div>
+
+        <div class="card box" style="grid-column: span 6;">
+          <h4>Change execution without formal authority</h4>
+          <p>Adoption through credibility, standard-setting, and operational design that reduces friction.</p>
+          <ul class="ul">
+            <li>Redesign workflows to make the right path the easy path</li>
+            <li>Clarify exceptions so standards remain meaningful</li>
+            <li>Translate technical constraints into executive decisions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <div class="section-title">
+        <h3>Focus</h3>
+        <span>Where I add immediate value</span>
+      </div>
+
+      <div class="card box">
+        <h4>Target environments</h4>
+        <ul class="ul">
+          <li>Regulated global enterprises where legal risk and audit expectations are real.</li>
+          <li>Organizations with high outside counsel dependency and a need for spend control and governance.</li>
+          <li>COO-aligned operating teams modernizing infrastructure: standards, systems, and execution cadence.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title">
+        <h3>Contact</h3>
+        <span>Direct channels</span>
+      </div>
+      <div class="card box">
+        <h4>Connect</h4>
+        <p>
+          Email: <a href="mailto:dimitrilucas@gmail.com">dimitrilucas@gmail.com</a><br/>
+          LinkedIn: <a href="https://www.linkedin.com/in/dimitri-lucas" target="_blank" rel="noreferrer">linkedin.com/in/dimitri-lucas</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Dimitri Lucas</div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#impact">Impact</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
